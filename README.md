@@ -58,7 +58,7 @@ integrate systems and automate workflows with AI. **Currently open to back-end o
     <td><b>Systems Analysis and Development (Technologist)</b><br/>Universidade Federal do Rio Grande do Norte — EAJ · Macaíba/RN<br/><i>Mar 2024 – present</i></td>
   </tr>
   <tr>
-    <td width="70" align="center"><img src="senai.png" alt="SENAI" height="55"/></td>
+    <td width="70" align="center"><img src="senai.jpg" alt="SENAI" height="55"/></td>
     <td><b>Junior Systems Developer (Professional Qualification)</b><br/>SENAI/RN · Online<br/><i>Oct 2026 – present</i></td>
   </tr>
 </table>
