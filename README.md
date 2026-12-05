@@ -9,9 +9,9 @@
 I'm 29, from Rio Grande do Norte, Brazil. I build full-stack projects that run in production,
 integrate systems and automate workflows with AI. **Currently open to back-end or full-stack internships.**
 
-<a href="https://www.linkedin.com/in/ayronmatos" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-ayronmatos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=mrayronmatos01@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-<a href="https://grade-tads.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Project-Grade%20TADS-2E86AB?style=for-the-badge&logo=vercel&logoColor=white" alt="Grade TADS"/></a>
+<a href="https://www.linkedin.com/in/ayronmatos" target="_blank"><img src="ic_linkedin.png" alt="LinkedIn" width="36" height="36"/></a>&nbsp;&nbsp;
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=mrayronmatos01@gmail.com" target="_blank"><img src="ic_email.png" alt="E-mail" width="36" height="36"/></a>&nbsp;&nbsp;
+<a href="https://github.com/mrayronmatos001" target="_blank"><img src="ic_github.png" alt="GitHub" width="36" height="36"/></a>
 
 </div>
 
@@ -19,32 +19,34 @@ integrate systems and automate workflows with AI. **Currently open to back-end o
 
 ## 💼 Experience
 
-**Intern — ChatClean** · *Jun 2025 – Dec 2025*
-`React` `Docker` `n8n` `PostgreSQL` `Evolution API` `VPS`
-
-- HTTP integrations and webhooks for a CRM system
-- Automations with and without AI agents
-- Landing pages with hosting and custom domains
-- Server setup and reverse proxy with SSL/HTTPS on a VPS
+<table>
+  <tr>
+    <td width="70" align="center"><img src="chatclean.png" alt="ChatClean" height="55"/></td>
+    <td><b>Intern — ChatClean</b> · <i>Jun 2025 – Dec 2025</i><br/><code>React</code> <code>Docker</code> <code>n8n</code> <code>PostgreSQL</code> <code>Evolution API</code> <code>VPS</code><br/><br/>• HTTP integrations and webhooks for a CRM system<br/>• Automations with and without AI agents<br/>• Landing pages with hosting and custom domains<br/>• Server setup and reverse proxy with SSL/HTTPS on a VPS</td>
+  </tr>
+</table>
 
 ---
 
 ## 🚀 Projects
 
-### [Grade TADS](https://grade-tads.vercel.app/)
-Web app to browse the curriculum of the Systems Analysis and Development course at UFRN.
-`Node.js` `Express`
-
-![Lighthouse Performance](https://img.shields.io/badge/Lighthouse%20Performance-99-1B7F4C?style=flat-square&logo=lighthouse&logoColor=white)
-![Lighthouse Accessibility](https://img.shields.io/badge/Lighthouse%20Accessibility-100-1B7F4C?style=flat-square&logo=lighthouse&logoColor=white)
+<table>
+  <tr>
+    <td width="70" align="center"><img src="gradetads.png" alt="Grade TADS" height="55"/></td>
+    <td><b><a href="https://grade-tads.vercel.app/">Grade TADS</a></b><br/>Web app to browse the curriculum of the Systems Analysis and Development course at UFRN.<br/><code>Node.js</code> <code>Express</code><br/><br/><img src="https://img.shields.io/badge/Lighthouse%20Performance-99-1B7F4C?style=flat-square&logo=lighthouse&logoColor=white" alt="Lighthouse Performance 99"/> <img src="https://img.shields.io/badge/Lighthouse%20Accessibility-100-1B7F4C?style=flat-square&logo=lighthouse&logoColor=white" alt="Lighthouse Accessibility 100"/></td>
+  </tr>
+</table>
 
 ---
 
 ## 🏆 Awards
 
-**2× Champion — ELI Agro Challenge** · *Oct 2026*
-Winner in the *Family Farming* and *General* tracks of the Local Agribusiness Innovation Ecosystem competition (Sebrae-RN & Fundação CERTI).
-`BMC` `Pitch` `MVP` `Design Thinking`
+<table>
+  <tr>
+    <td width="70" align="center"><img src="eliagro.png" alt="ELI Agro" height="55"/></td>
+    <td><b>2× Champion — ELI Agro Challenge</b> · <i>Oct 2026</i><br/>Winner in the <i>Family Farming</i> and <i>General</i> tracks of the Local Agribusiness Innovation Ecosystem competition (Sebrae-RN &amp; Fundação CERTI).<br/><code>BMC</code> <code>Pitch</code> <code>MVP</code> <code>Design Thinking</code></td>
+  </tr>
+</table>
 
 ---
 
@@ -56,7 +58,7 @@ Winner in the *Family Farming* and *General* tracks of the Local Agribusiness In
     <td><b>Systems Analysis and Development (Technologist)</b><br/>Universidade Federal do Rio Grande do Norte — EAJ · Macaíba/RN<br/><i>Mar 2024 – present</i></td>
   </tr>
   <tr>
-    <td width="70" align="center"><img src="senai.jpg" alt="SENAI" height="55"/></td>
+    <td width="70" align="center"><img src="senai.png" alt="SENAI" height="55"/></td>
     <td><b>Junior Systems Developer (Professional Qualification)</b><br/>SENAI/RN · Online<br/><i>Oct 2026 – present</i></td>
   </tr>
 </table>
@@ -93,7 +95,7 @@ Winner in the *Family Farming* and *General* tracks of the Local Agribusiness In
 
 ## 🌎 Languages
 
-🇧🇷 Portuguese (native) · 🇺🇸 English (B1) · 🇪🇸 Spanish (A1)
+<img src="flag_br.png" alt="Brazil" height="16"/> Portuguese (native) &nbsp;·&nbsp; <img src="flag_us.png" alt="USA" height="16"/> English (B1) &nbsp;·&nbsp; <img src="flag_es.png" alt="Spain" height="16"/> Spanish (A1)
 
 ---
 
