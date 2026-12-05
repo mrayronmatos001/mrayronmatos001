@@ -101,7 +101,6 @@ integrate systems and automate workflows with AI. **Currently open to back-end o
 
 ## 📊 GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=mrayronmatos001&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrayronmatos001&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165"/>
+<img src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" height="165"/> <img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" height="165"/> <img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" height="165"/> </div>
 
 </div>
