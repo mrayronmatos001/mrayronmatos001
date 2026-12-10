@@ -7,49 +7,57 @@
 **Systems Analysis and Development student at UFRN · Back-end · Full-stack · AI Automation**
 
 I'm 29, from Rio Grande do Norte, Brazil. I build full-stack projects that run in production,
-integrate systems and automate workflows with AI. **Currently open to back-end or full-stack internships.**
+integrate systems and automate workflows with AI.
+
+**🟢 Currently open to back-end or full-stack internships.**
+
+<br/>
 
 <a href="https://www.linkedin.com/in/ayronmatos" target="_blank"><img src="ic_linkedin.png" alt="LinkedIn" width="36" height="36"/></a>&nbsp;&nbsp;
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mrayronmatos01@gmail.com" target="_blank"><img src="ic_email.png" alt="E-mail" width="36" height="36"/></a>&nbsp;&nbsp;
 <a href="https://github.com/mrayronmatos001" target="_blank"><img src="ic_github.png" alt="GitHub" width="36" height="36"/></a>
 
-</div>
+<br/>
 
 ## 💻 Technologies
 
-**Languages**
+### Languages
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="48" height="48"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java" width="48" height="48"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="48" height="48"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart" title="Dart" width="48" height="48"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" width="48" height="48"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" title="C++"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" title="Java"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" title="TypeScript"/>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" title="Dart"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" title="Python"/>
 
-**Frameworks & Tools**
+### Frameworks & Tools
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" alt="Angular" title="Angular" width="48" height="48"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" title="Spring Boot" width="48" height="48"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" title="Flutter" width="48" height="48"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" title="React" width="48" height="48"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="48" height="48"/>&nbsp;
-<img src="https://cdn.simpleicons.org/express/white" alt="Express" title="Express" width="48" height="48"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="48" height="48"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/n8n/n8n-original.svg" alt="n8n" title="n8n" width="48" height="48"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="48" height="48"/>
+<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" title="Angular"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" title="Spring Boot"/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" title="Flutter"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" title="React"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" title="Node.js"/>
+<img src="https://img.shields.io/badge/Express-404040?style=for-the-badge&logo=express&logoColor=white" alt="Express" title="Express"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" title="Docker"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" title="n8n"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" title="PostgreSQL"/>
 
-**Architectures:** Monolith · Microservices · P2P · Serverless · Client-Server
+### Architectures
 
----
+<img src="https://img.shields.io/badge/Monolith-374151?style=for-the-badge" alt="Monolith"/>
+<img src="https://img.shields.io/badge/Microservices-374151?style=for-the-badge" alt="Microservices"/>
+<img src="https://img.shields.io/badge/P2P-374151?style=for-the-badge" alt="P2P"/>
+<img src="https://img.shields.io/badge/Serverless-374151?style=for-the-badge" alt="Serverless"/>
+<img src="https://img.shields.io/badge/Client--Server-374151?style=for-the-badge" alt="Client-Server"/>
+
+<br/>
 
 ## 🌎 Languages
 
-<img src="flag_br.png" alt="Brazil" height="16"/> Portuguese (native) &nbsp;·&nbsp; <img src="flag_us.png" alt="USA" height="16"/> English (B1) &nbsp;·&nbsp; <img src="flag_es.png" alt="Spain" height="16"/> Spanish (A1)
+<img src="flag_br.png" alt="Brazil" height="16"/> **Portuguese** (native) &nbsp;·&nbsp; <img src="flag_us.png" alt="USA" height="16"/> **English** (B1) &nbsp;·&nbsp; <img src="flag_es.png" alt="Spain" height="16"/> **Spanish** (A1)
 
----
+<br/>
 
 ## 📊 GitHub Stats
-
-<div align="center">
 
 <img src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="31%"/>
 <img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" width="31%"/>
