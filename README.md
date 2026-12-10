@@ -14,8 +14,7 @@ integrate systems and automate workflows with AI.
 <br/>
 
 <a href="https://www.linkedin.com/in/ayronmatos" target="_blank"><img src="ic_linkedin.png" alt="LinkedIn" width="36" height="36"/></a>&nbsp;&nbsp;
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=mrayronmatos01@gmail.com" target="_blank"><img src="ic_email.png" alt="E-mail" width="36" height="36"/></a>&nbsp;&nbsp;
-<a href="https://github.com/mrayronmatos001" target="_blank"><img src="ic_github.png" alt="GitHub" width="36" height="36"/></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=mrayronmatos01@gmail.com" target="_blank"><img src="ic_email.png" alt="E-mail" width="36" height="36"/></a>
 
 <br/>
 <br/>
