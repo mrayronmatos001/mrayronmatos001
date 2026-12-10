@@ -6,7 +6,8 @@
 
 **Systems Analysis and Development student at UFRN · Back-end · Full-stack · AI Automation**
 
-I'm 29, from Rio Grande do Norte, Brazil. I build full-stack projects that run in production,
+I'm 29, from Rio Grande do Norte, Brazil.<br/>
+I build full-stack projects that run in production,<br/>
 integrate systems and automate workflows with AI.
 
 **🟢 Currently open to back-end or full-stack internships.**
