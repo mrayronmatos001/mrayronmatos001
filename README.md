@@ -53,7 +53,9 @@ integrate systems and automate workflows with AI.
 
 ## 🌎 Languages
 
-<img src="flag_br.png" alt="Brazil" height="16"/> **Portuguese** (native) &nbsp;·&nbsp; <img src="flag_us.png" alt="USA" height="16"/> **English** (B1) &nbsp;·&nbsp; <img src="flag_es.png" alt="Spain" height="16"/> **Spanish** (A1)
+<img src="flag_br.png" alt="Brazil" height="28" align="middle"/> <img src="https://img.shields.io/badge/Portuguese-Native-009C3B?style=for-the-badge" alt="Portuguese (native)" align="middle"/>&nbsp;&nbsp;&nbsp;
+<img src="flag_us.png" alt="USA" height="28" align="middle"/> <img src="https://img.shields.io/badge/English-B1-3C3B6E?style=for-the-badge" alt="English (B1)" align="middle"/>&nbsp;&nbsp;&nbsp;
+<img src="flag_es.png" alt="Spain" height="28" align="middle"/> <img src="https://img.shields.io/badge/Spanish-A1-AA151B?style=for-the-badge" alt="Spanish (A1)" align="middle"/>
 
 <br/>
 
