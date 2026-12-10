@@ -49,6 +49,10 @@ integrate systems and automate workflows with AI. **Currently open to back-end o
 
 ## 📊 GitHub Stats
 
-<img src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" height="165"/> <img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" height="165"/> <img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" height="165"/> </div>
+<div align="center">
+
+<img src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="31%"/>
+<img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" width="31%"/>
+<img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" width="31%"/>
 
 </div>
